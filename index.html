@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portafolio web personal de desarrollo frontend con HTML5, CSS3 y JavaScript puro.">
+    <title>Inicio | Portafolio Web Personal</title>
+    <!-- Hojas de estilo globales y específicas por página -->
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+    <!-- Encabezado compartido en todas las páginas -->
+    <header class="site-header">
+        <nav class="navbar container" aria-label="Navegación principal">
+            <a href="index.html" class="logo">Marcos<span>.dev</span></a>
+            <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Abrir menú de navegación" aria-expanded="false">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+            </button>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="index.html" class="nav-link">Inicio</a></li>
+                <li><a href="about.html" class="nav-link">Sobre mí</a></li>
+                <li><a href="skills.html" class="nav-link">Habilidades</a></li>
+                <li><a href="projects.html" class="nav-link">Proyectos</a></li>
+                <li><a href="contact.html" class="nav-link">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Contenido principal de la página de Inicio -->
+    <main>
+        <!-- Sección Hero -->
+        <section class="hero">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <span class="hero-greeting">¡Hola! Bienvenido a mi portafolio</span>
+                    <h1 class="hero-title">Soy <span>Marcos Del Pezo</span>, Soporte de servicios TI</h1>
+                    <p class="hero-description">
+                        Apasionado de la tecnología, con vocación de servicio, trabajo en equipo y adaptación a 
+cambios que envuelvan nuevos aprendizajes y experiencias profesionales.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="projects.html" class="btn btn-primary">Ver proyectos</a>
+                        <a href="contact.html" class="btn btn-outline">Contáctame</a>
+                    </div>
+                </div>
+                <div class="hero-media">
+                    <img src="assets/img/profile-avatar.svg" alt="Ilustración de telecomunicaciones de Marcos Del Pezo" class="hero-avatar">
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Resumen de fortalezas -->
+        <section class="section">
+            <div class="container">
+                <header class="section-header">
+                    <span class="section-tag">Resumen</span>
+                    <h2 class="section-title">¿Qué aporto a cada proyecto?</h2>
+                    <p class="section-subtitle">
+                        Me enfoco en brindar un servicio de soporte combinando asistencia directa con el usuario y buenas prácticas de seguridad en cuanto a prevención y corrección de fallos en infraestructura, seguridad de dispositivos y recursos de tecnología de la información.
+                    </p>
+                </header>
+
+                <div class="highlights-grid">
+                    <article class="highlight-card">
+                        <div class="highlight-icon" aria-hidden="true">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="16 18 22 12 16 6"></polyline>
+                                <polyline points="8 6 2 12 8 18"></polyline>
+                            </svg>
+                        </div>
+                        <h3>Gestión de incidencias y soporte</h3>
+                        <p>Atención de requerimientos mediante tickets en herramientas open source. Asitencia técnica presencial y en remoto en hardware y software.</p>
+                    </article>
+
+                    <article class="highlight-card">
+                        <div class="highlight-icon" aria-hidden="true">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                                <line x1="8" y1="21" x2="16" y2="21"></line>
+                                <line x1="12" y1="17" x2="12" y2="21"></line>
+                            </svg>
+                        </div>
+                        <h3>Seguridad TI</h3>
+                        <p>Aplicación de controles de seguridad por medio de políticas y baja tecnológica de acuerdo a dirección corporativa.</p>
+                    </article>
+
+                    <article class="highlight-card">
+                        <div class="highlight-icon" aria-hidden="true">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                            </svg>
+                        </div>
+                        <h3>Comunicaciones móviles</h3>
+                        <p>Experiencia en core network, gestión de implementación y configuración de servicios de voz, camel, gprs, 3G, Lte, VoLte en red de Claro.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pie de página compartido en todas las páginas -->
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <p class="footer-copy">&copy; <span id="current-year"></span> Marcos Del Pezo. Todos los derechos reservados.</p>
+            <ul class="footer-links">
+                <li><a href="https://github.com/usuario-ejemplo" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+                <li><a href="https://www.linkedin.com/in/usuario-ejemplo" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                <li><a href="https://wa.me/593991816680?text=Hola%2C%20vi%20tu%20portafolio%20web" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+                <li><a href="mailto:marc.130824@gmail.com">Correo</a></li>
+            </ul>
+        </div>
+    </footer>
+
+    <!-- Script global -->
+    <script src="js/main.js"></script>
+</body>
+</html>

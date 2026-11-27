@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Ilustración de perfil profesional de telecomunicaciones">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#101714"/>
+      <stop offset="100%" stop-color="#1b3b2c"/>
+    </linearGradient>
+    <linearGradient id="towerGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e5d3b3"/>
+      <stop offset="100%" stop-color="#348760"/>
+    </linearGradient>
+    <radialGradient id="glowGrad" cx="50%" cy="32%" r="50%">
+      <stop offset="0%" stop-color="#e5d3b3" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#1b3b2c" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Fondo oscuro y verde esmeralda suave -->
+  <rect width="400" height="400" rx="36" fill="url(#bgGrad)"/>
+  <circle cx="200" cy="145" r="150" fill="url(#glowGrad)"/>
+
+  <!-- Retícula sutil de red / fibra óptica -->
+  <g stroke="#348760" stroke-width="1.5" opacity="0.55">
+    <line x1="56" y1="305" x2="145" y2="258"/>
+    <line x1="344" y1="305" x2="255" y2="258"/>
+    <line x1="72" y1="100" x2="128" y2="128"/>
+    <line x1="328" y1="100" x2="272" y2="128"/>
+  </g>
+  <g fill="#e5d3b3" opacity="0.8">
+    <circle cx="56" cy="305" r="4"/>
+    <circle cx="344" cy="305" r="4"/>
+    <circle cx="72" cy="100" r="4"/>
+    <circle cx="328" cy="100" r="4"/>
+  </g>
+
+  <!-- Ondas de radiofrecuencia / señal -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M168 106a44 44 0 0 0 0 64" stroke="#e5d3b3" stroke-width="3.5" opacity="0.95"/>
+    <path d="M148 88a72 72 0 0 0 0 100" stroke="#7ad3a8" stroke-width="3" opacity="0.8"/>
+    <path d="M128 70a98 98 0 0 0 0 136" stroke="#348760" stroke-width="2.5" opacity="0.75"/>
+
+    <path d="M232 106a44 44 0 0 1 0 64" stroke="#e5d3b3" stroke-width="3.5" opacity="0.95"/>
+    <path d="M252 88a72 72 0 0 1 0 100" stroke="#7ad3a8" stroke-width="3" opacity="0.8"/>
+    <path d="M272 70a98 98 0 0 1 0 136" stroke="#348760" stroke-width="2.5" opacity="0.75"/>
+  </g>
+
+  <!-- Torre de telecomunicaciones -->
+  <g stroke="url(#towerGrad)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <line x1="200" y1="112" x2="200" y2="142"/>
+    <polygon points="200,142 152,312 248,312"/>
+    <line x1="184" y1="198" x2="216" y2="198"/>
+    <line x1="170" y1="248" x2="230" y2="248"/>
+    <line x1="158" y1="292" x2="242" y2="292"/>
+    <line x1="184" y1="198" x2="230" y2="248" stroke-width="2.5"/>
+    <line x1="216" y1="198" x2="170" y2="248" stroke-width="2.5"/>
+    <line x1="170" y1="248" x2="242" y2="292" stroke-width="2.5"/>
+    <line x1="230" y1="248" x2="158" y2="292" stroke-width="2.5"/>
+  </g>
+
+  <!-- Emisor superior -->
+  <circle cx="200" cy="138" r="10" fill="#e5d3b3"/>
+  <circle cx="200" cy="138" r="5" fill="#101714"/>
+
+  <!-- Etiqueta inferior -->
+  <rect x="115" y="334" width="170" height="30" rx="15" fill="#101714" stroke="#e5d3b3" stroke-width="2"/>
+  <text x="200" y="354" text-anchor="middle" fill="#f6f1e7" font-family="Segoe UI, sans-serif" font-size="13" font-weight="600">Telecomunicaciones</text>
+</svg>

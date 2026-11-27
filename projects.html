@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Galería de proyectos web desarrollados con HTML5, CSS3 y JavaScript puro.">
+    <title>Proyectos | Portafolio Web Personal</title>
+    <!-- Hojas de estilo globales y específicas por página -->
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+    <!-- Encabezado compartido en todas las páginas -->
+    <header class="site-header">
+        <nav class="navbar container" aria-label="Navegación principal">
+            <a href="index.html" class="logo">Marcos<span>.dev</span></a>
+            <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Abrir menú de navegación" aria-expanded="false">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+            </button>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="index.html" class="nav-link">Inicio</a></li>
+                <li><a href="about.html" class="nav-link">Sobre mí</a></li>
+                <li><a href="skills.html" class="nav-link">Habilidades</a></li>
+                <li><a href="projects.html" class="nav-link">Proyectos</a></li>
+                <li><a href="contact.html" class="nav-link">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Contenido principal de la página de Proyectos -->
+    <main>
+        <section class="section">
+            <div class="container">
+                <header class="section-header">
+                    <span class="section-tag">Proyectos</span>
+                    <h1 class="section-title">Trabajos destacados</h1>
+                    <p class="section-subtitle">
+                        Proyectos de formación profesional en áreas del sector tecnológico y de telecomunicaciones.
+                    </p>
+                </header>
+
+                <div class="projects-grid">
+                    <!-- Proyecto 1 -->
+                    <article class="project-card">
+                        <img src="assets/img/seguridad.jpg" alt="Captura del proyecto Gestor de Tareas Kanban" class="project-img">
+                        <div class="project-body">
+                            <h2>Seguridad informática</h2>
+                            <p>
+                                Presentación de soluciones de seguridad en la nube (EDR, XDR, CASB), prevención de fuga de 
+información (DLP). .
+                            </p>
+                            <div class="project-tags">
+                                <span class="badge">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path></svg>
+                                    Netskope
+                                </span>
+                                <span class="badge">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                                    Symantec
+                                </span>
+                                <span class="badge">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
+                                    CrowdStrike
+                                </span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://ejemplo.com/demo-kanban" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Demo</a>
+                                <a href="https://github.com/usuario-ejemplo/kanban-js" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Código</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Proyecto 2 -->
+                    <article class="project-card">
+                        <img src="assets/img/soporte.jpg" alt="Captura del proyecto Catálogo de Tienda Digital" class="project-img">
+                        <div class="project-body">
+                            <h2>Soporte técnico</h2>
+                            <p>
+                                 Administración de máquinas virtuales con Vmware, mantenimiento de computadores físicos y sistemas de control de automatismo.
+                            </p>
+                            <div class="project-tags">
+                                <span class="badge">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+                                    DELL
+                                </span>
+                                <span class="badge">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"></rect><rect x="9" y="9" width="6" height="6"></rect></svg>
+                                    HP
+                                </span>
+                                <span class="badge">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18h18"></path><rect x="4" y="4" width="16" height="11" rx="2"></rect></svg>
+                                    LENOVO
+                                </span>
+                                <span class="badge">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="8" rx="2"></rect><rect x="2" y="14" width="20" height="8" rx="2"></rect></svg>
+                                    VMWARE
+                                </span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://ejemplo.com/demo-tienda" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Demo</a>
+                                <a href="https://github.com/usuario-ejemplo/catalogo-web" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Código</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Proyecto 3 -->
+                    <article class="project-card">
+                        <img src="assets/img/roaming.webp" alt="Captura del proyecto Panel de Finanzas Personales" class="project-img">
+                        <div class="project-body">
+                            <h2>Roaming internacional</h2>
+                            <p>
+                                 Pruebas de calidad de servicio con operadoras externas, gestión de implementación de servicios de voz, camel, gprs, 3G, Lte, VoLte en red de Claro. .
+                            </p>
+                            <div class="project-tags">
+                                <span class="badge">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.55a11 11 0 0 1 14.08 0"></path><path d="M1.42 9a16 16 0 0 1 21.16 0"></path><path d="M8.53 16.11a6 6 0 0 1 6.95 0"></path><line x1="12" y1="20" x2="12.01" y2="20"></line></svg>
+                                    América Móvil
+                                </span>
+                                <span class="badge">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect><line x1="12" y1="18" x2="12.01" y2="18"></line></svg>
+                                    T-Mobile
+                                </span>
+                                <span class="badge">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+                                    AT&T
+                                </span>
+                                <span class="badge">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+                                    Vodafone
+                                </span>
+                                <span class="badge">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M2 12h20"></path></svg>
+                                    Resto del mundo
+                                </span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://ejemplo.com/demo-finanzas" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Demo</a>
+                                <a href="https://github.com/usuario-ejemplo/finanzas-panel" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Código</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pie de página compartido en todas las páginas -->
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <p class="footer-copy">&copy; <span id="current-year"></span> Marcos Del Pezo. Todos los derechos reservados.</p>
+            <ul class="footer-links">
+                <li><a href="https://github.com/usuario-ejemplo" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+                <li><a href="https://www.linkedin.com/in/usuario-ejemplo" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                <li><a href="https://wa.me/593999999999?text=Hola%2C%20vi%20tu%20portafolio%20web" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+                <li><a href="mailto:contacto@ejemplo.com">Correo</a></li>
+            </ul>
+        </div>
+    </footer>
+
+    <!-- Script global -->
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Biografía personal, trayectoria académica, experiencia y descarga de currículum vitae.">
+    <title>Sobre mí | Portafolio Web Personal</title>
+    <!-- Hojas de estilo globales y específicas por página -->
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+    <!-- Encabezado compartido en todas las páginas -->
+    <header class="site-header">
+        <nav class="navbar container" aria-label="Navegación principal">
+            <a href="index.html" class="logo">Marcos<span>.dev</span></a>
+            <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Abrir menú de navegación" aria-expanded="false">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+            </button>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="index.html" class="nav-link">Inicio</a></li>
+                <li><a href="about.html" class="nav-link">Sobre mí</a></li>
+                <li><a href="skills.html" class="nav-link">Habilidades</a></li>
+                <li><a href="projects.html" class="nav-link">Proyectos</a></li>
+                <li><a href="contact.html" class="nav-link">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Contenido principal de la página Sobre mí -->
+    <main>
+        <section class="section">
+            <div class="container">
+                <header class="section-header">
+                    <span class="section-tag">Sobre mí</span>
+                    <h1 class="section-title">Conoce mi historia y trayectoria</h1>
+                    <p class="section-subtitle">
+                        Mi camino en el sector tecnológico y de telecomunicaciones asicomo los proyectos que han marcado mi aprendizaje.
+                    </p>
+                </header>
+
+                <div class="about-grid">
+                    <!-- Tarjeta izquierda: Biografía y descarga de CV -->
+                    <article class="about-card">
+                        <h2>Mi perfil profesional</h2>
+                        <p>
+                            Hola, soy <strong>Marcos Del Pezo</strong>, ingeniero en telecomunicaciones con experiencia en gestión de proyectos de tecnología, comunicaciones móviles y asistencia en soluciones de seguridad informática para entornos empresariales y masivos.
+                        </p>
+                        <p>
+                            Disfruto transformar ideas en propuestas de valor que ayuden a proteger el activo más importante de una organización, como lo son los datos y la información.
+                        </p>
+                        <p>
+                            Fuera del soporte, me gusta aprender sobre nuevas tecnologías que ayuden a mejorar el entorno comunitario y calidad de vida de la sociedad en general.
+                        </p>
+                        <div class="about-cta">
+                            <a href="assets/docs/Cv_Marcos Del Pezo (1) (1).pdf" download class="btn btn-primary">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                    <polyline points="7 10 12 15 17 10"></polyline>
+                                    <line x1="12" y1="15" x2="12" y2="3"></line>
+                                </svg>
+                                Descargar CV (PDF)
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Tarjeta derecha: Línea de tiempo -->
+                    <article class="about-card">
+                        <h2>Formación y experiencia</h2>
+                        <ul class="timeline-list">
+                            <li class="timeline-item">
+                                <span class="timeline-date">2025 - Actualidad</span>
+                                <h3>Ingeniero de proyectos estándar</h3>
+                                <p class="timeline-place">HITSS S.A.</p>
+                                <p>Gestión y control de accesos a usuarios corporativos.
+                                    Asignación de roles de acuerdo con perfil de usuario en SAP Logon.
+                                    Gestión de consultas y actualización de registro de usuarios en base de datos Oracle.
+                                    Resolución de problemas a través de análisis de casos e interacción con usuarios.</p>
+                            </li>
+                            <li class="timeline-item">
+                                <span class="timeline-date">Febrero-Julio 2025</span>
+                                <h3>Asistente técnico</h3>
+                                <p class="timeline-place">CTI- ESPOL</p>
+                                <p>Administración de máquinas virtuales con Vmware.
+                                    Mantenimiento de computadores físicos.
+                                    Supervisión de mantenimientos para AACC del edificio y data center.
+                                    Coordinación de cronograma de mantenimientos de bienes con garantía técnica.
+                                    Administración, monitoreo y mantenimiento de almacenamiento hitachi y switches fibra canal.
+                                    Administración de sistemas de control de automatismo.
+                                    Actualización de seguridad de servidores Linux y equipos Windows.
+                                    Elaboración de informes técnicos.
+                                </p>
+                            </li>
+                            <li class="timeline-item">
+                                <span class="timeline-date">2022 - 2024</span>
+                                <h3>Ingeniero de soporte técnico</h3>
+                                <p class="timeline-place">Satélite S.A.</p>
+                                <p>Presentación de soluciones de seguridad en la nube (EDR, XDR, CASB), prevención de fuga de información (DLP).
+Gestión de incidencias y operaciones de TI.
+Reportes y plantillas de anexos de servicios, apoyo en implementación y dimensionamiento de 
+herramientas de seguridad de la información.
+Configuración de políticas de seguridad de datos almacenados y en tiempo real en solución de 
+Netskope de acuerdo con normativas de seguridad y requerimientos del cliente.
+Coordinación y asistencia técnica en procedimientos y desarrollo de proyectos con clientes.
+Integración de usuarios del directorio activo del cliente hacia plataforma de Netskope.
+                                    
+                                </p>
+                            </li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pie de página compartido en todas las páginas -->
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <p class="footer-copy">&copy; <span id="current-year"></span> Marcos Del Pezo. Todos los derechos reservados.</p>
+            <ul class="footer-links">
+                <li><a href="https://github.com/usuario-ejemplo" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+                <li><a href="https://www.linkedin.com/in/usuario-ejemplo" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                <li><a href="https://wa.me/593999999999?text=Hola%2C%20vi%20tu%20portafolio%20web" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+                <li><a href="mailto:contacto@ejemplo.com">Correo</a></li>
+            </ul>
+        </div>
+    </footer>
+
+    <!-- Script global -->
+    <script src="js/main.js"></script>
+</body>
+</html>
